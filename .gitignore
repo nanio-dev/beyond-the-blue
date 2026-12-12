@@ -1,0 +1,8 @@
+/media/summer-1080p.mp4
+/media/summer-4k.mp4
+/dist/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
